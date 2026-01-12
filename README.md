@@ -26,6 +26,26 @@ Paradise Nursery is a dynamic e-commerce web application for plant enthusiasts. 
 
 ### Installation Steps
 1. Clone the repository:
-```bash
-git clone <repository-url>
-cd paradise-nursery
+    ```
+    git clone https://github.com/DopeGrammerZA/react-graded-app.git
+
+    ```
+
+    2. Navigate to the project directory:
+    ```
+        react-graded-app
+
+    ```
+    3. Install dependencies:
+    ```
+    npm install
+
+    ```
+
+    4. Run the application:
+    ```
+    npm run dev
+
+    ```
+
+
