@@ -1,0 +1,224 @@
+.about-us-container {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+.about-us-container h1 {
+  color: #2e7d32;
+  font-weight: bold;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.about-us-container h1::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(90deg, #2e7d32, #4caf50);
+  border-radius: 2px;
+}
+
+.about-image {
+  text-align: center;
+  padding: 40px;
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.about-image:hover {
+  transform: scale(1.02);
+}
+
+.feature-card {
+  height: 100%;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card .card-body {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.feature-card h5 {
+  color: #2e7d32;
+  font-weight: 600;
+  margin: 15px 0 10px;
+}
+
+.feature-card p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.values-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin-top: 20px;
+}
+
+.values-list li {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 1.1rem;
+  position: relative;
+  padding-left: 30px;
+}
+
+.values-list li:last-child {
+  border-bottom: none;
+}
+
+.values-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #4caf50;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.values-list strong {
+  color: #2e7d32;
+}
+
+.contact-card {
+  background: linear-gradient(135deg, #a5d6a7 0%, #81c784 100%);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 5px 20px rgba(129, 199, 132, 0.3);
+}
+
+.contact-card h3 {
+  color: white;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.contact-card p {
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+}
+
+.contact-card strong {
+  display: inline-block;
+  width: 100px;
+  color: #e8f5e9;
+}
+
+/* Team Section */
+.team-section {
+  margin-top: 50px;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.team-member {
+  text-align: center;
+  padding: 20px;
+}
+
+.team-avatar {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  color: #2e7d32;
+}
+
+/* Mission Statement */
+.mission-statement {
+  background: linear-gradient(135deg, #f1f8e9, #dcedc8);
+  border-left: 5px solid #4caf50;
+  padding: 25px;
+  border-radius: 10px;
+  margin: 30px 0;
+}
+
+.mission-statement blockquote {
+  font-style: italic;
+  font-size: 1.2rem;
+  color: #555;
+  margin: 0;
+}
+
+.mission-statement cite {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #2e7d32;
+  text-align: right;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-us-container {
+    padding: 20px 10px;
+  }
+  
+  .about-image {
+    padding: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .feature-card {
+    margin-bottom: 15px;
+  }
+  
+  .values-list li {
+    font-size: 1rem;
+    padding-left: 25px;
+  }
+  
+  .contact-card {
+    padding: 20px;
+  }
+}
+
+/* Animation for values list */
+.values-list li {
+  animation: slideIn 0.5s ease-out;
+  animation-fill-mode: both;
+}
+
+.values-list li:nth-child(1) { animation-delay: 0.1s; }
+.values-list li:nth-child(2) { animation-delay: 0.2s; }
+.values-list li:nth-child(3) { animation-delay: 0.3s; }
+.values-list li:nth-child(4) { animation-delay: 0.4s; }
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
