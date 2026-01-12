@@ -2,7 +2,7 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Button, Container } from 'react-bootstrap';
 // Import icons correctly
-import EcoIcon from '@mui/icons-material/Eco';
+// import EcoIcon from '@mui/icons-material/Eco';
 import LocalShippingIcon from '@mui/icons-material/LocalShipping';
 import HeadsetMicIcon from '@mui/icons-material/HeadsetMic';
 import ShieldIcon from '@mui/icons-material/Shield';
@@ -35,7 +35,7 @@ const Home = () => {
           {/* Features Section */}
           <div className="row mt-5 pt-5">
             <div className="col-md-3 col-6 text-center mb-4">
-              <EcoIcon style={{ fontSize: '40px', color: '#4caf50' }} />
+              {/* <EcoIcon style={{ fontSize: '40px', color: '#4caf50' }} /> */}
               <p className="mt-2">Premium Quality</p>
             </div>
             <div className="col-md-3 col-6 text-center mb-4">
